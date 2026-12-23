@@ -1,0 +1,136 @@
+series,detector,fault,seed,caught,delay,false_alarms_per_1000
+nyc_taxi,STL,spike,0,0.8,0.0,2.4539877300613497
+nyc_taxi,STL,spike,1,0.8,0.0,2.8629856850715747
+nyc_taxi,STL,spike,2,1.0,0.0,2.658486707566462
+nyc_taxi,STL,spike,3,0.9,0.0,2.8629856850715747
+nyc_taxi,STL,spike,4,1.0,0.0,2.8629856850715747
+nyc_taxi,STL,shift,0,0.4,10.0,2.3504273504273505
+nyc_taxi,STL,shift,1,0.1,21.0,3.2051282051282053
+nyc_taxi,STL,shift,2,0.2,9.5,2.5641025641025643
+nyc_taxi,STL,shift,3,0.6,15.0,2.9914529914529915
+nyc_taxi,STL,shift,4,0.4,3.0,2.9914529914529915
+nyc_taxi,STL,drift,0,0.7,19.0,2.3504273504273505
+nyc_taxi,STL,drift,1,0.6,22.0,3.2051282051282053
+nyc_taxi,STL,drift,2,0.3,13.0,2.5641025641025643
+nyc_taxi,STL,drift,3,1.0,20.0,2.9914529914529915
+nyc_taxi,STL,drift,4,0.5,18.0,2.7777777777777777
+nyc_taxi,Isolation Forest,spike,0,0.8,0.0,9.611451942740286
+nyc_taxi,Isolation Forest,spike,1,0.6,0.0,10.429447852760736
+nyc_taxi,Isolation Forest,spike,2,0.7,0.0,10.224948875255624
+nyc_taxi,Isolation Forest,spike,3,0.7,0.0,10.020449897750511
+nyc_taxi,Isolation Forest,spike,4,1.0,0.0,10.224948875255624
+nyc_taxi,Isolation Forest,shift,0,1.0,0.0,9.188034188034187
+nyc_taxi,Isolation Forest,shift,1,0.9,7.0,10.683760683760683
+nyc_taxi,Isolation Forest,shift,2,0.8,1.0,10.47008547008547
+nyc_taxi,Isolation Forest,shift,3,0.9,0.0,10.47008547008547
+nyc_taxi,Isolation Forest,shift,4,0.9,0.0,10.256410256410257
+nyc_taxi,Isolation Forest,drift,0,0.7,12.0,9.188034188034187
+nyc_taxi,Isolation Forest,drift,1,0.9,16.0,10.683760683760683
+nyc_taxi,Isolation Forest,drift,2,0.8,12.0,10.47008547008547
+nyc_taxi,Isolation Forest,drift,3,0.7,13.0,10.47008547008547
+nyc_taxi,Isolation Forest,drift,4,0.6,12.0,10.256410256410257
+nyc_taxi,Transformer,spike,0,1.0,0.0,8.997955010224949
+nyc_taxi,Transformer,spike,1,1.0,0.0,10.633946830265849
+nyc_taxi,Transformer,spike,2,1.0,0.0,10.429447852760736
+nyc_taxi,Transformer,spike,3,1.0,0.0,10.633946830265849
+nyc_taxi,Transformer,spike,4,1.0,0.0,10.838445807770961
+nyc_taxi,Transformer,shift,0,1.0,0.0,9.188034188034187
+nyc_taxi,Transformer,shift,1,1.0,0.0,10.897435897435898
+nyc_taxi,Transformer,shift,2,1.0,0.0,10.256410256410257
+nyc_taxi,Transformer,shift,3,1.0,0.0,10.683760683760683
+nyc_taxi,Transformer,shift,4,1.0,0.0,11.324786324786325
+nyc_taxi,Transformer,drift,0,0.7,9.0,9.188034188034187
+nyc_taxi,Transformer,drift,1,0.8,16.0,10.897435897435898
+nyc_taxi,Transformer,drift,2,0.7,9.0,10.256410256410257
+nyc_taxi,Transformer,drift,3,0.7,11.0,10.683760683760683
+nyc_taxi,Transformer,drift,4,0.6,16.0,11.324786324786325
+machine_temperature_system_failure,STL,spike,0,0.5,0.0,1.0832280194981043
+machine_temperature_system_failure,STL,spike,1,0.4,0.0,1.0832280194981043
+machine_temperature_system_failure,STL,spike,2,0.5,0.0,1.1734970211229463
+machine_temperature_system_failure,STL,spike,3,0.2,0.0,1.0832280194981043
+machine_temperature_system_failure,STL,spike,4,0.2,0.0,1.1734970211229463
+machine_temperature_system_failure,STL,shift,0,0.1,0.0,1.0121457489878543
+machine_temperature_system_failure,STL,shift,1,0.3,0.0,1.2881854987118144
+machine_temperature_system_failure,STL,shift,2,0.1,0.0,1.104158998895841
+machine_temperature_system_failure,STL,shift,3,0.1,0.0,1.104158998895841
+machine_temperature_system_failure,STL,shift,4,0.0,,1.0121457489878543
+machine_temperature_system_failure,STL,drift,0,0.2,18.0,1.0121457489878543
+machine_temperature_system_failure,STL,drift,1,0.3,9.0,1.1961722488038278
+machine_temperature_system_failure,STL,drift,2,0.1,0.0,1.104158998895841
+machine_temperature_system_failure,STL,drift,3,0.2,11.5,1.104158998895841
+machine_temperature_system_failure,STL,drift,4,0.1,23.0,1.104158998895841
+machine_temperature_system_failure,Isolation Forest,spike,0,1.0,0.0,8.124210146235782
+machine_temperature_system_failure,Isolation Forest,spike,1,1.0,0.0,8.124210146235782
+machine_temperature_system_failure,Isolation Forest,spike,2,1.0,0.0,7.763134139736414
+machine_temperature_system_failure,Isolation Forest,spike,3,1.0,0.0,8.214479147860624
+machine_temperature_system_failure,Isolation Forest,spike,4,1.0,0.0,7.943672142986099
+machine_temperature_system_failure,Isolation Forest,shift,0,1.0,0.0,8.281192491718807
+machine_temperature_system_failure,Isolation Forest,shift,1,0.9,0.0,7.91313949208686
+machine_temperature_system_failure,Isolation Forest,shift,2,0.9,0.0,7.821126242178874
+machine_temperature_system_failure,Isolation Forest,shift,3,0.8,0.0,8.373205741626794
+machine_temperature_system_failure,Isolation Forest,shift,4,0.8,0.0,8.005152741994847
+machine_temperature_system_failure,Isolation Forest,drift,0,1.0,11.0,8.281192491718807
+machine_temperature_system_failure,Isolation Forest,drift,1,1.0,9.0,7.91313949208686
+machine_temperature_system_failure,Isolation Forest,drift,2,0.9,7.0,7.821126242178874
+machine_temperature_system_failure,Isolation Forest,drift,3,1.0,16.0,8.373205741626794
+machine_temperature_system_failure,Isolation Forest,drift,4,1.0,12.0,8.005152741994847
+machine_temperature_system_failure,Transformer,spike,0,1.0,0.0,12.908467232352411
+machine_temperature_system_failure,Transformer,spike,1,1.0,0.0,13.179274237226936
+machine_temperature_system_failure,Transformer,spike,2,1.0,0.0,12.637660227477884
+machine_temperature_system_failure,Transformer,spike,3,1.0,0.0,12.998736233977253
+machine_temperature_system_failure,Transformer,spike,4,1.0,0.0,12.908467232352411
+machine_temperature_system_failure,Transformer,shift,0,1.0,0.0,13.065881486934119
+machine_temperature_system_failure,Transformer,shift,1,1.0,0.0,13.157894736842104
+machine_temperature_system_failure,Transformer,shift,2,1.0,0.0,12.697828487302171
+machine_temperature_system_failure,Transformer,shift,3,1.0,0.0,13.249907986750092
+machine_temperature_system_failure,Transformer,shift,4,1.0,0.0,13.065881486934119
+machine_temperature_system_failure,Transformer,drift,0,0.8,1.0,13.065881486934119
+machine_temperature_system_failure,Transformer,drift,1,0.8,7.5,13.157894736842104
+machine_temperature_system_failure,Transformer,drift,2,0.9,2.0,12.697828487302171
+machine_temperature_system_failure,Transformer,drift,3,0.8,4.0,13.249907986750092
+machine_temperature_system_failure,Transformer,drift,4,0.8,4.0,13.065881486934119
+ambient_temperature_system_failure,STL,spike,0,1.0,0.0,32.99643281807372
+ambient_temperature_system_failure,STL,spike,1,1.0,0.0,33.59096313912009
+ambient_temperature_system_failure,STL,spike,2,1.0,0.0,31.807372175980976
+ambient_temperature_system_failure,STL,spike,3,1.0,0.0,32.10463733650416
+ambient_temperature_system_failure,STL,spike,4,1.0,0.0,30.023781212841854
+ambient_temperature_system_failure,STL,shift,0,0.6,0.0,32.974001268230815
+ambient_temperature_system_failure,STL,shift,1,0.6,3.0,36.144578313253014
+ambient_temperature_system_failure,STL,shift,2,1.0,0.0,32.02282815472416
+ambient_temperature_system_failure,STL,shift,3,0.8,0.0,31.0716550412175
+ambient_temperature_system_failure,STL,shift,4,0.8,2.5,32.656943563728596
+ambient_temperature_system_failure,STL,drift,0,0.7,11.0,31.70577045022194
+ambient_temperature_system_failure,STL,drift,1,1.0,14.0,35.51046290424857
+ambient_temperature_system_failure,STL,drift,2,0.9,13.0,32.656943563728596
+ambient_temperature_system_failure,STL,drift,3,0.9,11.0,31.0716550412175
+ambient_temperature_system_failure,STL,drift,4,0.9,11.0,31.388712745719722
+ambient_temperature_system_failure,Isolation Forest,spike,0,1.0,0.0,28.240190249702735
+ambient_temperature_system_failure,Isolation Forest,spike,1,1.0,0.0,29.131985731272295
+ambient_temperature_system_failure,Isolation Forest,spike,2,1.0,0.0,27.94292508917955
+ambient_temperature_system_failure,Isolation Forest,spike,3,1.0,0.0,27.94292508917955
+ambient_temperature_system_failure,Isolation Forest,spike,4,1.0,0.0,27.051129607609987
+ambient_temperature_system_failure,Isolation Forest,shift,0,0.6,0.0,25.364616360177553
+ambient_temperature_system_failure,Isolation Forest,shift,1,0.8,1.5,31.0716550412175
+ambient_temperature_system_failure,Isolation Forest,shift,2,0.8,0.0,29.803424223208623
+ambient_temperature_system_failure,Isolation Forest,shift,3,0.9,0.0,29.169308814204186
+ambient_temperature_system_failure,Isolation Forest,shift,4,0.9,0.0,27.90107799619531
+ambient_temperature_system_failure,Isolation Forest,drift,0,0.5,6.0,25.364616360177553
+ambient_temperature_system_failure,Isolation Forest,drift,1,0.9,13.0,31.0716550412175
+ambient_temperature_system_failure,Isolation Forest,drift,2,0.8,9.0,29.803424223208623
+ambient_temperature_system_failure,Isolation Forest,drift,3,0.7,12.0,29.169308814204186
+ambient_temperature_system_failure,Isolation Forest,drift,4,0.8,6.5,27.90107799619531
+ambient_temperature_system_failure,Transformer,spike,0,1.0,0.0,34.78002378121284
+ambient_temperature_system_failure,Transformer,spike,1,1.0,0.0,33.59096313912009
+ambient_temperature_system_failure,Transformer,spike,2,1.0,0.0,33.59096313912009
+ambient_temperature_system_failure,Transformer,spike,3,1.0,0.0,32.99643281807372
+ambient_temperature_system_failure,Transformer,spike,4,1.0,0.0,32.99643281807372
+ambient_temperature_system_failure,Transformer,shift,0,1.0,0.0,34.242232086239696
+ambient_temperature_system_failure,Transformer,shift,1,1.0,0.0,34.87634749524413
+ambient_temperature_system_failure,Transformer,shift,2,1.0,0.0,34.559289790741914
+ambient_temperature_system_failure,Transformer,shift,3,1.0,0.0,33.60811667723526
+ambient_temperature_system_failure,Transformer,shift,4,1.0,0.0,33.29105897273304
+ambient_temperature_system_failure,Transformer,drift,0,0.7,11.0,34.242232086239696
+ambient_temperature_system_failure,Transformer,drift,1,0.9,10.0,34.87634749524413
+ambient_temperature_system_failure,Transformer,drift,2,0.7,9.0,34.559289790741914
+ambient_temperature_system_failure,Transformer,drift,3,0.8,7.5,33.60811667723526
+ambient_temperature_system_failure,Transformer,drift,4,0.8,7.0,33.29105897273304
